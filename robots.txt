@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jayeshtal98.github.io/momnest/sitemap.xml
